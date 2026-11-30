@@ -75,9 +75,7 @@
         let todosLosProductos = [];
 
         // 1. Leer número de mesa desde la URL (ej. ?mesa=4)
-        const params = new URLSearchParams(window.location.search);
-        const mesa = params.get("mesa") || "1";
-        document.getElementById("badge-mesa").textContent = `Mesa #${mesa}`;
+      
 
         // 2. Cargar catálogo desde las mismas APIs de la app Android
         async function cargarMenu() {
